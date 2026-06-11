@@ -1,0 +1,24 @@
+{
+  "extensions": [
+    {
+      "id": "console-logger",
+      "displayName": "ConsoleLogger 调试器",
+      "version": "0.1.0",
+      "description": "实时查看 ConsoleLogger 日志树与历史快照 · 远程录制(色板/会话名) · 搜索高亮 · Dump 离线分析",
+      "minHostApiVersion": 1,
+      "sizeBytes": 14768,
+      "sha256": "6797da42b82fb303f720611b415f7d24e9d66b5632dfd6d34db8ff8c3339ee59",
+      "url": "https://github.com/htyashes-crypto/GMAppExtensions/releases/download/ext-console-logger-v0.1.0/console-logger-0.1.0.zip"
+    },
+    {
+      "id": "blueprint-debug",
+      "displayName": "蓝图调试器",
+      "version": "0.1.0",
+      "description": "追踪蓝图执行:解释器日志树 · 执行历史 · 嵌套子上下文 · 搜索/复制 · Dump 离线分析",
+      "minHostApiVersion": 1,
+      "sizeBytes": 14178,
+      "sha256": "a9b2391c30e4d4bcbefc7db34513c6da28f2945a556ffc8fed7a89fe86378bec",
+      "url": "https://github.com/htyashes-crypto/GMAppExtensions/releases/download/ext-blueprint-debug-v0.1.0/blueprint-debug-0.1.0.zip"
+    }
+  ]
+}
