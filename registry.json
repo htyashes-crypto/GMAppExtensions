@@ -19,6 +19,16 @@
       "sizeBytes": 14178,
       "sha256": "a9b2391c30e4d4bcbefc7db34513c6da28f2945a556ffc8fed7a89fe86378bec",
       "url": "https://github.com/htyashes-crypto/GMAppExtensions/releases/download/ext-blueprint-debug-v0.1.0/blueprint-debug-0.1.0.zip"
+    },
+    {
+      "id": "mod-debug",
+      "displayName": "Mod 调试器",
+      "version": "0.1.0",
+      "description": "追踪 Mod 行为执行:解释器日志树 · 执行历史 · 嵌套子上下文 · 搜索/复制 · Dump 离线分析",
+      "minHostApiVersion": 1,
+      "sizeBytes": 14129,
+      "sha256": "d6db1276bc50ff84c7ef2f3603cfe44dbd13857382bea01a967c791c6daa3561",
+      "url": "https://github.com/htyashes-crypto/GMAppExtensions/releases/download/ext-mod-debug-v0.1.0/mod-debug-0.1.0.zip"
     }
   ]
 }
